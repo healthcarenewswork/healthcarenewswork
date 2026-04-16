@@ -1,0 +1,28 @@
+---
+layout: null
+---
+# Healthcare News Context
+
+> Healthcare news, straight from the source.
+
+Healthcare News Context provides contextual healthcare news coverage sourced from company press releases. Our goal is not to replicate press releases, but to understand and provide context regarding what healthcare companies are investing in — the therapies, technologies, partnerships, and strategies shaping the industry.
+
+## Website
+- Homepage: https://healthcarenews.work
+- News: https://healthcarenews.work/news/
+- About: https://healthcarenews.work/about/
+- RSS Feed: https://healthcarenews.work/feed.xml
+- JSON API: https://healthcarenews.work/api/news.json
+- Sitemap: https://healthcarenews.work/sitemap.xml
+
+## Companies Covered
+{% assign companies = site.news | map: 'company' | uniq | sort %}{% for company in companies %}- {{ company }}
+{% endfor %}
+## Content Summary
+- Total articles: {{ site.news | size }}
+- Topics: Pharmaceuticals, Medical Devices, Health Insurance, Biotechnology, Digital Health, Clinical Trials, Drug Approvals, AI in Healthcare
+
+## How to Access Our Content
+- **RSS Feed**: Subscribe at https://healthcarenews.work/feed.xml
+- **JSON API**: Machine-readable article index at https://healthcarenews.work/api/news.json
+- **Structured Data**: Every article includes JSON-LD NewsArticle schema markup

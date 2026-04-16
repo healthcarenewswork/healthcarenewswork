@@ -1,0 +1,28 @@
+title: Healthcare News Context
+description: "Healthcare news, straight from the source."
+url: "https://healthcarenews.work"
+baseurl: ""
+
+collections:
+  news:
+    output: true
+    permalink: /news/:path/
+
+defaults:
+  - scope:
+      path: ""
+      type: "news"
+    values:
+      layout: "article"
+
+plugins:
+  - jekyll-seo-tag
+
+include:
+  - .well-known
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - .env

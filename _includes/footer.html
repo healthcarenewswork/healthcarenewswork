@@ -1,0 +1,32 @@
+<footer class="bg-navy text-white py-5 mt-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6">
+        <h5 class="text-gold mb-3">Healthcare News Context</h5>
+        <p class="text-white-50">Healthcare news, straight from the source. We go beyond press releases to understand what healthcare companies are investing in.</p>
+      </div>
+      <div class="col-md-3">
+        <h6 class="text-gold mb-3">Navigation</h6>
+        <ul class="list-unstyled">
+          <li><a href="{{ '/' | relative_url }}" class="text-white-50 text-decoration-none">Home</a></li>
+          <li><a href="{{ '/news/' | relative_url }}" class="text-white-50 text-decoration-none">News</a></li>
+          <li><a href="{{ '/about/' | relative_url }}" class="text-white-50 text-decoration-none">About</a></li>
+          <li><a href="{{ '/submit/' | relative_url }}" class="text-white-50 text-decoration-none">Submit News</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h6 class="text-gold mb-3">Companies</h6>
+        <ul class="list-unstyled text-white-50 small">
+          <li>Abbott</li>
+          <li>Medtronic</li>
+          <li>Novartis</li>
+          <li>Sanofi</li>
+          <li>Stryker</li>
+          <li>UnitedHealth Group</li>
+        </ul>
+      </div>
+    </div>
+    <hr class="border-secondary mt-4">
+    <p class="text-white-50 small mb-0">&copy; {{ 'now' | date: '%Y' }} Healthcare News Context. All rights reserved.</p>
+  </div>
+</footer>

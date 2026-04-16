@@ -1,0 +1,15 @@
+---
+layout: null
+---
+{
+  "schema_version": "v1",
+  "name_for_human": "Healthcare News Context",
+  "name_for_model": "healthcare_news_context",
+  "description_for_human": "Healthcare news coverage sourced from company press releases, providing context on what healthcare companies are investing in.",
+  "description_for_model": "Healthcare News Context provides news articles covering major healthcare companies including Abbott, Medtronic, Novartis, Sanofi, Stryker, and UnitedHealth Group. Articles are sourced from official press releases and cover topics like drug approvals, medical devices, clinical trials, AI in healthcare, and digital health. Access structured article data at /api/news.json, RSS at /feed.xml, and full content for LLMs at /llms-full.txt.",
+  "auth": { "type": "none" },
+  "api": { "type": "openapi", "url": "{{ site.url }}/api/news.json" },
+  "logo_url": "{{ site.url }}/assets/images/favicon.png",
+  "contact_email": "kinlane@gmail.com",
+  "legal_info_url": "{{ site.url }}/about/"
+}

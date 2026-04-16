@@ -1,0 +1,44 @@
+---
+layout: default
+title: About
+---
+<section class="container py-5">
+  <div class="row justify-content-center">
+    <div class="col-lg-8">
+      <h1 class="section-title">About Healthcare News Context</h1>
+
+      <div class="about-section">
+        <h3 class="text-navy">Our Mission</h3>
+        <p>Healthcare News Context goes beyond simply replicating company press releases. Our goal is to understand what healthcare companies are actually investing in — the therapies, technologies, partnerships, and strategies shaping the industry — and provide the context readers need to see the bigger picture.</p>
+        <p>Press releases tell you what a company announced. We help you understand what it means, where the investment is going, and why it matters for healthcare.</p>
+
+        <h3 class="text-navy mt-4">What We Do</h3>
+        <p>We monitor press releases from the world's leading healthcare companies and turn them into news coverage that connects the dots. Rather than echoing corporate messaging, we focus on surfacing the investments, trends, and strategic bets that define where healthcare is headed.</p>
+        <p>Our coverage spans pharmaceuticals, medical devices, health insurance, biotechnology, and digital health — from drug approvals and clinical trials to AI adoption, regulatory developments, and sustainability initiatives.</p>
+
+        <h3 class="text-navy mt-4">Companies We Cover</h3>
+        <div class="row g-3 mt-2 mb-4">
+          {% assign companies = site.news | map: 'company' | uniq | sort %}
+          {% for company in companies %}
+          <div class="col-6 col-md-4">
+            <div class="p-3 bg-light rounded text-center">
+              <span class="fw-semibold text-navy">{{ company }}</span>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+
+        <h3 class="text-navy mt-4">Our Approach</h3>
+        <ul>
+          <li><strong>Source-first:</strong> Every article links back to its original press release.</li>
+          <li><strong>Clear language:</strong> We cut through corporate jargon to deliver the facts.</li>
+          <li><strong>Timely coverage:</strong> News published as companies announce it.</li>
+          <li><strong>No opinion, just facts:</strong> We report what companies say, not what we think.</li>
+        </ul>
+
+        <h3 class="text-navy mt-4">Submit News</h3>
+        <p>Are you a healthcare company with news to share? We welcome press release submissions from healthcare organizations. <a href="{{ '/submit/' | relative_url }}" class="text-gold">Submit your news</a> for consideration.</p>
+      </div>
+    </div>
+  </div>
+</section>

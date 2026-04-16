@@ -1,0 +1,21 @@
+---
+layout: null
+---
+# Healthcare News Context — Full Article Index
+
+> Healthcare news, straight from the source.
+
+{% assign sorted_news = site.news | sort: 'date' | reverse %}{% for article in sorted_news %}
+---
+
+## {{ article.title }}
+
+- **Date**: {{ article.date | date: '%Y-%m-%d' }}
+- **Company**: {{ article.company }}
+- **Tags**: {{ article.tags | join: ', ' }}
+- **URL**: {{ article.url | absolute_url }}
+- **Source**: {{ article.source_url }}
+
+{{ article.content | strip_html | strip_newlines | truncatewords: 200 }}
+
+{% endfor %}
