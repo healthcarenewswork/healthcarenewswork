@@ -1,16 +1,28 @@
-## Hi there 👋
+# Healthcare News Context
 
-<!--
-**healthcarenewswork/healthcarenewswork** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Healthcare news, straight from the source.**
 
-Here are some ideas to get you started:
+Healthcare News Context goes beyond replicating company press releases. We help readers understand what healthcare companies are actually investing in -- the therapies, technologies, partnerships, and strategies shaping the industry -- and provide the context needed to see the bigger picture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What We Cover
+
+We cover press releases from major healthcare companies including:
+
+- **Pharmaceuticals** -- Novartis, Sanofi
+- **Medical Devices** -- Abbott, Medtronic, Stryker
+- **Health Insurance** -- UnitedHealth Group
+
+## Our Approach
+
+- **Source-first** -- Every article links back to its original press release
+- **Clear language** -- We cut through corporate jargon to deliver the facts
+- **Timely coverage** -- News published as companies announce it
+- **No opinion, just facts** -- We report what companies say, not what we think
+
+## Website
+
+Visit us at [healthcarenews.work](https://healthcarenews.work)
+
+---
+
+*Healthcare News Context -- Transforming healthcare press releases into news you can use.*
